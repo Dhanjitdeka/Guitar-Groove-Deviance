@@ -1,0 +1,15 @@
+# Core dependencies for Guitar Groove Deviance
+# Note: OpenL3 may have compatibility issues with Python 3.13
+# Alternative: Use librosa + custom feature extraction
+librosa>=0.10.1
+numpy>=1.24.0
+scikit-learn>=1.3.0
+torch>=2.0.0
+matplotlib>=3.7.0
+soundfile>=0.12.1
+tensorflow>=2.13.0
+tqdm>=4.65.0
+pandas>=2.0.0
+seaborn>=0.12.0
+# For audio feature extraction (OpenL3 alternative)
+essentia>=2.1b6.dev1100
